@@ -7,7 +7,7 @@ on:
 
 env:
   AWS_REGION: us-east-1
-  ROLE_ARN: arn:aws:iam::476454157556:role/my-bphs-role
+  ROLE_ARN: arn:aws:iam::476454157556:role/minha-function-bphs
 
 permissions:
   id-token: write   # necessario para solicitar o JWT
